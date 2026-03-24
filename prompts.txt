@@ -1,0 +1,19 @@
+1. Write a Playwright scraper skeleton for ekantipur.com entertainment section in Python
+
+2. How to extract article title from h2 a selector using Playwright
+
+3. How to extract image URL using data-src attribute for lazy loaded images in Playwright
+
+4. How to find cartoon section using class*='cartoon' selector in Playwright
+
+5. How to extract author name from alt text of an image in Python
+
+6. How to save extracted data to output.json with Nepali text using ensure_ascii=False
+
+7. How to handle missing elements safely using if/else in Playwright Python
+
+8. How to wait for page to fully load using wait_for_load_state networkidle in Playwright
+
+9. How to fix uv not recognized error in Windows PowerShell
+
+10. How to scroll page to load dynamic content in Playwright
